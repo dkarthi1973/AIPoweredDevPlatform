@@ -1,0 +1,43 @@
+{
+    "name": "AI Development Platform",
+    "version": "1.0.0",
+    "description": "Advanced AI-powered development platform for building full-stack applications through natural language",
+    "author": "AI Dev Team",
+    "python_version": "3.13.3",
+    "dependencies": {
+        "fastapi": "0.115.6",
+        "streamlit": "latest",
+        "langgraph": "0.4.7",
+        "pydantic": "2.9.2",
+        "ollama": "latest",
+        "sqlalchemy": "latest"
+    },
+    "llm_models": [
+        "llama3.1",
+        "mistral"
+    ],
+    "features": [
+        "Natural language to code generation",
+        "Multi-agent system with LangGraph",
+        "Project management",
+        "Code review and optimization",
+        "Interactive chat assistant",
+        "Quick code generation",
+        "Multiple project templates",
+        "SQLite database",
+        "RESTful API",
+        "Modern web UI"
+    ],
+    "entry_points": {
+        "main": "main.py",
+        "backend": "backend/main.py",
+        "frontend": "frontend/app.py"
+    },
+    "ports": {
+        "backend": 8000,
+        "frontend": 8501,
+        "ollama": 11434
+    },
+    "license": "MIT",
+    "repository": "https://github.com/yourusername/ai-dev-platform"
+}
